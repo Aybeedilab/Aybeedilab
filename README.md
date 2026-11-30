@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Abdullah
 
-<!--
-**Aybeedilab/Aybeedilab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Data Science student at DHA Suffa University, Karachi, and App Developer Intern at Bitsframe.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**PoolX (Bitsframe):** carpool mobile app built with Flutter and Firebase. Preparing the migration plan for PoolX V2 in React Native on Supabase. Company project, so the code is private.
+
+**[Cognivision](https://github.com/Aybeedilab/Cognivision):** React Native app for the Cognivision Hackathon at DHA Suffa University, with a sign up and login flow and AR tap to measure distances with the camera.
+
+## Skills
+
+Python · Flutter · React Native · Firebase · Supabase · Git/GitHub · Statistical Analysis · Machine Learning
+
+## Interests
+
+Data science, data analysis, business intelligence and machine learning
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/abdullahkinan33)
